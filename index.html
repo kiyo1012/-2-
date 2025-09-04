@@ -3,19 +3,83 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>シンプルなホームページ</title>
+    <title>リンクスライフ株式会社</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header>
-        <h1>ようこそ！</h1>
+        <nav>
+            <div class="container">
+                <a href="#hero" class="logo">リンクスライフ株式会社</a>
+                <ul>
+                    <li><a href="#about">会社概要</a></li>
+                    <li><a href="#services">事業内容</a></li>
+                    <li><a href="#contact">お問い合わせ</a></li>
+                </ul>
+            </div>
+        </nav>
     </header>
+
     <main>
-        <p>これはシンプルなホームページです。</p>
+        <section id="hero">
+            <div class="container">
+                <h1>“つなぐ力”で、人と社会の豊かさを拡張し続ける。</h1>
+                <p>ともに、人生を豊かに。 (Enriching Life, Together.)</p>
+            </div>
+        </section>
+
+        <section id="about" class="fade-in">
+            <div class="container">
+                <h2>会社概要</h2>
+                <p>リンクスライフ株式会社は、『人生をより豊かにするお手伝い。』をミッションに掲げています。『“つなぐ力”で、人と社会の豊かさを拡張し続ける。』というビジョンのもと、ファイナンス、住まい、学びといった領域をシームレスにつなぎ、データとテクノロジーでお客様の挑戦を後押しすることで、ライフステージに合わせた価値を提供し続けます。</p>
+            </div>
+        </section>
+
+        <section id="services" class="fade-in">
+            <div class="container">
+                <h2>事業内容</h2>
+                <div class="service-grid">
+                    <div class="service-item">
+                        <h3>ファイナンシャル・ウェルビーイング</h3>
+                        <p>お金の不安をゼロにし、可処分“時間”と“マインド”を増やします。</p>
+                    </div>
+                    <div class="service-item">
+                        <h3>ビジネス＆ライフ・アクセラレーション</h3>
+                        <p>DXと資金調達で挑戦のスピードを倍速にします。</p>
+                    </div>
+                    <div class="service-item">
+                        <h3>ラーニング＆コミュニティ</h3>
+                        <p>情報格差をなくし、互いに学び・支え合う場を創出します。</p>
+                    </div>
+                    <div class="service-item">
+                        <h3>リアルエステート・ソリューション</h3>
+                        <p>住まい・資産の最適化で人生設計をトータルサポートします。</p>
+                    </div>
+                    <div class="service-item">
+                        <h3>インシュアランス＆リスクマネジメント</h3>
+                        <p>「守る力」で家族と事業の未来を盤石にします。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="fade-in">
+            <div class="container">
+                <h2>お問い合わせ</h2>
+                <p>ご質問やご相談は、お気軽にご連絡ください。</p>
+                <p>Email: <a href="mailto:linkslife.biz@gmail.com">linkslife.biz@gmail.com</a></p>
+                <p>電話番号: <a href="tel:08055182047">080-5518-2047</a></p>
+                <p>住所: 群馬県高崎市正観寺町1028-3 カーサカメリア203号</p>
+            </div>
+        </section>
     </main>
+
     <footer>
-        <p>&copy; 2025 シンプルなホームページ</p>
+        <div class="container">
+            <p>&copy; 2025 リンクスライフ株式会社. All Rights Reserved.</p>
+        </div>
     </footer>
+
     <script src="script.js"></script>
 </body>
 </html>

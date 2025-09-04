@@ -1,26 +1,159 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;600&display=swap');
+
+/* 基本的なスタイル */
 body {
-    font-family: sans-serif;
+    font-family: 'Noto Sans JP', sans-serif;
+    margin: 0;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f4f7f9;
+    background-image: linear-gradient(to right, rgba(0,0,0,0.02) 1px, transparent 1px),
+                      linear-gradient(to bottom, rgba(0,0,0,0.02) 1px, transparent 1px);
+    background-size: 20px 20px;
+}
+
+.container {
+    width: 85%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+h1, h2, h3 {
+    font-weight: 600;
+}
+
+/* ヘッダーとナビゲーション (Glassmorphism) */
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 0;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #333;
+    text-decoration: none;
+}
+
+nav ul {
     margin: 0;
     padding: 0;
+    list-style: none;
+    display: flex;
 }
 
-header {
-    background-color: #D2B48C;
-    color: #654321;
-    padding: 1rem;
+nav ul li a {
+    display: block;
+    padding: 0.5rem 1rem;
+    text-decoration: none;
+    color: #555;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #007bff;
+}
+
+/* セクション共通 */
+section {
+    padding: 4rem 0;
+}
+
+/* ヒーローセクション */
+#hero {
+    background: linear-gradient(45deg, #1c88f2, #0052a2);
+    color: #fff;
+    text-align: center;
+    padding: 6rem 0;
+}
+
+#hero h1 {
+    font-size: 2.4rem;
+    margin-bottom: 0.5rem;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.2); /* Add text shadow for better readability */
+    background: linear-gradient(45deg, #fefde8, #ffffff); /* Subtle gold-to-white gradient */
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+#hero p {
+    font-size: 1.2rem;
+}
+
+/* 事業内容セクション (Glassmorphism) */
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.service-item {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 10px;
+    padding: 2rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+}
+
+.service-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    background: rgba(255, 255, 255, 0.85);
+}
+
+/* スクロールアニメーション */
+.fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* お問い合わせセクション */
+#contact {
     text-align: center;
 }
 
-main {
-    padding: 1rem;
-}
-
+/* フッター */
 footer {
-    background-color: #D2B48C;
-    color: #654321;
-    padding: 1rem;
+    background: #333;
+    color: #fff;
     text-align: center;
-    position: fixed;
-    bottom: 0;
-    width: 100%;
+    padding: 2rem 0;
+}
+
+/* レスポンシブ対応 */
+@media (max-width: 768px) {
+    header .container {
+        flex-direction: column;
+    }
+
+    nav ul {
+        margin-top: 1rem;
+    }
+
+    #hero h1 {
+        font-size: 1.8rem;
+    }
 }
